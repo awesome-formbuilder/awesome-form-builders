@@ -113,3 +113,7 @@ A curated list of awesome form builders for developers, designers, and businesse
 - **Formgong Form Generator** - Describe a form in plain words or start from one of eight common forms, then edit the fields with a live preview.
   - [Website](https://formgong.com/en/tools/form-generator/)
   - Features: HTML, Tailwind, Bootstrap 5, React and Vue code plus a prompt for AI site builders from the same fields; no sign-up to copy the code; the form only sends once you add a free Formgong access key.
+
+- **Enform** - Describe the survey or form in one sentence; it reads your website and builds it in your colours, fonts and tone, then reads the written answers and counts what people said.
+  - [Website](https://enform.co/?ref=awesome-form-builders)
+  - Features: Form built from a one-sentence prompt in your brand, one shareable link that works on any phone with no respondent account, counts of open-ended answers that open to the replies behind them, one-click remix, webhooks, Google Sheets, Slack, public API and a Claude connector (remote MCP server). Free to start.
