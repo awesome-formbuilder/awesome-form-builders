@@ -117,3 +117,7 @@ A curated list of awesome form builders for developers, designers, and businesse
 - **Enform** - Describe the survey or form in one sentence; it reads your website and builds it in your colours, fonts and tone, then reads the written answers and counts what people said.
   - [Website](https://enform.co/?ref=awesome-form-builders)
   - Features: Form built from a one-sentence prompt in your brand, one shareable link that works on any phone with no respondent account, counts of open-ended answers that open to the replies behind them, one-click remix, webhooks, Google Sheets, Slack, public API and a Claude connector (remote MCP server). Free to start.
+
+- **DodoForm** - AI form builder for answers that don't arrive neatly: people can type, record a voice note, take a photo or paste a messy email, and the AI fills the fields.
+  - [Website](https://www.dodoform.com/)
+  - Features: Forms from a one-sentence description or 269 templates, a confidence score on every AI-filled field with a review queue for uncertain records, an email-in address per extractor (forwarded emails become records), Google Sheets, Slack, Notion and signed webhooks on every plan, CSV export, Android app. Free plan with unlimited responses.
