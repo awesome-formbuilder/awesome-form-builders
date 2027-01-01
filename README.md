@@ -121,3 +121,6 @@ A curated list of awesome form builders for developers, designers, and businesse
 - **DodoForm** - AI form builder for answers that don't arrive neatly: people can type, record a voice note, take a photo or paste a messy email, and the AI fills the fields.
   - [Website](https://www.dodoform.com/)
   - Features: Forms from a one-sentence description or 269 templates, a confidence score on every AI-filled field with a review queue for uncertain records, an email-in address per extractor (forwarded emails become records), Google Sheets, Slack, Notion and signed webhooks on every plan, CSV export, Android app. Free plan with unlimited responses.
+- **FormPine** - Turn a brief or pasted questions into a form and edit the draft before publishing.
+  - [Website](https://formpine.com/)
+  - Features: AI question drafting, file uploads without a respondent account, QR sharing and CSV export.
